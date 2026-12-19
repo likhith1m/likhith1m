@@ -8,7 +8,7 @@
   <a href="https://likhith-portfolioo-qm84.netlify.app"><strong>Portfolio</strong></a> •
   <a href="https://github.com/likhith1m"><strong>GitHub</strong></a> •
   <a href="https://linkedin.com/in/likhith-m-b0b8993b0"><strong>LinkedIn</strong></a> •
-  <a href="https://instagram.com/likhithhh__21"><strong>Instagram</strong></a>
+  <a href="https://instagram.com/likhithh__21"><strong>Instagram</strong></a>
 </p>
 
 <img src="https://komarev.com/ghpvc/?username=likhith1m&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile views" />
