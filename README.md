@@ -26,7 +26,7 @@ I'm a developer from India interested in building useful applications with **Art
 - 🤝 Interested in collaborating on **AI/ML, open-source, and full-stack projects**
 - 💬 Ask me about **Python, AI/ML, web development, and video editing**
 - 🌐 Explore my work: **[likhith-portfolioo-qm84.netlify.app](https://likhith-portfolioo-qm84.netlify.app)**
-- 📫 Reach me at **sonulikith@gmail.com**
+- 📫 Reach me at **sonulikith102@gmail.com**
 
 ## 🧰 Tech Stack
 
@@ -93,7 +93,7 @@ I'm a developer from India interested in building useful applications with **Art
   <a href="https://linkedin.com/in/likhith-m-b0b8993b0">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
   </a>
-  <a href="https://instagram.com/likhithhh__21">
+  <a href="https://instagram.com/likhithh__21">
     <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Follow on Instagram" />
   </a>
   <a href="mailto:sonulikith@gmail.com">
